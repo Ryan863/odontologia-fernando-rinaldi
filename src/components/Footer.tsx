@@ -1,6 +1,6 @@
+import Image from "next/image";
 import { AtSign, ExternalLink, MapPin, Phone } from "lucide-react";
 import { CLINIC_INFO, NAV_LINKS } from "@/data/clinic";
-import BrandLogo from "@/components/BrandLogo";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -9,9 +9,21 @@ export default function Footer() {
     <footer className="bg-[#08121D] text-white border-t border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-          {/* Identificação Institucional */}
+          {/* Identificação Institucional com Logo Oficial */}
           <div className="md:col-span-5 space-y-5">
-            <BrandLogo variant="footer" showSubtitle />
+            <a
+              href="#conteudo"
+              aria-label="Odontologia Fernando Rinaldi - Topo"
+              className="inline-block"
+            >
+              <Image
+                src="/images/logo-clinica.png"
+                alt="Odontologia Fernando Rinaldi"
+                width={1383}
+                height={777}
+                className="h-14 sm:h-16 w-auto object-contain brightness-0 invert opacity-95"
+              />
+            </a>
 
             <p className="text-sm text-white/75 leading-relaxed max-w-md">
               {CLINIC_INFO.proposition}
@@ -44,7 +56,7 @@ export default function Footer() {
           {/* Contato & Redes */}
           <div className="md:col-span-4 space-y-3 text-sm text-white/75">
             <p className="text-[11px] font-semibold tracking-[0.18em] uppercase text-[#D1AE79] mb-4">
-              Atendimento &amp; Canais
+              Atendimento em Tubarão – SC
             </p>
 
             <div className="flex items-start gap-2.5">
@@ -53,10 +65,7 @@ export default function Footer() {
                 strokeWidth={1.75}
                 aria-hidden="true"
               />
-              <p className="leading-relaxed">
-                Av. José Acácio Moreira, 1743 – 1º andar, Dehon, Tubarão – SC,
-                CEP 88704-557
-              </p>
+              <p className="leading-relaxed">{CLINIC_INFO.addressShort}</p>
             </div>
 
             <div className="flex items-center gap-2.5 tabular-nums">

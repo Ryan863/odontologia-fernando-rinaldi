@@ -69,16 +69,16 @@ export default function SpecialistSection() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="spec-grid grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          {/* Coluna Fotográfica */}
+          {/* Foto Real do Dr. Fernando em Atendimento */}
           <div className="spec-media lg:col-span-5">
             <div className="relative rounded-xl overflow-hidden border border-white/10 bg-[#13263A]">
               <div className="relative aspect-[3/4] w-full">
                 <Image
-                  src="/images/planejamento-clinico.jpg"
-                  alt="Planejamento digital odontológico em Implantodontia e Ortodontia na Odontologia Fernando Rinaldi"
+                  src="/images/dr-fernando-atendimento.jpg"
+                  alt="Dr. Fernando da Silva Rinaldi em atendimento clínico na Odontologia Fernando Rinaldi em Tubarão"
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
-                  className="object-cover object-center"
+                  className="object-cover object-top"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#08121D]/90 via-transparent to-transparent" />
               </div>
@@ -92,7 +92,7 @@ export default function SpecialistSection() {
                   {CLINIC_INFO.doctor}
                 </p>
                 <p className="text-xs text-white/75 mt-0.5">
-                  Atuação dedicada em {CLINIC_INFO.specialties}
+                  {CLINIC_INFO.specialties} • {CLINIC_INFO.city}
                 </p>
               </div>
             </div>
@@ -104,18 +104,18 @@ export default function SpecialistSection() {
               O Especialista &amp; Padrão de Atendimento
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight leading-[1.06] text-white text-balance">
-              Experiência clínica em Implantodontia e Ortodontia guiada pelo
-              rigor em biossegurança.
+              Precisão em lentes de porcelana, implantodontia e rigor em
+              biossegurança.
             </h2>
 
             <p className="mt-6 text-base sm:text-lg text-white/80 leading-relaxed">
-              À frente da Odontologia Fernando Rinaldi, o{" "}
+              À frente da Odontologia Fernando Rinaldi em Tubarão, o{" "}
               <strong className="font-semibold text-white">
                 {CLINIC_INFO.doctor} ({CLINIC_INFO.cro})
               </strong>{" "}
-              conduz cada reabilitação oral e planejamento ortodôntico com
-              atenção criteriosa ao diagnóstico, à funcionalidade mastigatória e
-              à naturalidade estética.
+              conduz reabilitações estéticas com lentes em porcelana, implantes
+              dentários e tratamentos ortodônticos com atenção criteriosa ao
+              diagnóstico, à função mastigatória e à naturalidade do sorriso.
             </p>
 
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -128,7 +128,7 @@ export default function SpecialistSection() {
                 </div>
                 <p className="text-sm text-white/75 leading-relaxed">
                   Protocolos rigorosos de esterilização, organização clínica e
-                  controle de ambiente reconhecidos pelos próprios pacientes.
+                  cuidado em cada etapa reconhecidos pelos próprios pacientes.
                 </p>
               </div>
 
@@ -136,28 +136,18 @@ export default function SpecialistSection() {
                 <div className="flex items-center gap-2.5 text-[#D1AE79] mb-2">
                   <Award className="w-5 h-5" strokeWidth={1.75} aria-hidden="true" />
                   <h3 className="text-xs font-semibold tracking-[0.14em] uppercase text-white">
-                    Atendimento sem Pressa
+                    Atendimento com Hora Marcada
                   </h3>
                 </div>
                 <p className="text-sm text-white/75 leading-relaxed">
-                  Consultas exclusivamente com hora marcada em Tubarão e
-                  Imbituba, explicando cada etapa técnica com clareza e ética.
+                  Consultas individualizadas no Bairro Dehon, em Tubarão, com
+                  horário estendido até as 20h00 para sua comodidade.
                 </p>
               </div>
             </div>
 
-            {/* Links de Autoridade (Doctoralia & Instagram) */}
+            {/* Links de Autoridade (Instagram Oficial & Doctoralia) */}
             <div className="mt-8 pt-7 border-t border-white/10 flex flex-wrap items-center gap-3">
-              <a
-                href={CLINIC_INFO.doctoralia}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 hover:border-[#B48A4E] text-xs font-medium text-white transition-colors min-h-[44px]"
-              >
-                <span>Perfil no Doctoralia</span>
-                <ExternalLink className="w-3.5 h-3.5 text-[#D1AE79]" strokeWidth={1.75} aria-hidden="true" />
-              </a>
-
               <a
                 href={CLINIC_INFO.instagramClinic}
                 target="_blank"
@@ -170,14 +160,13 @@ export default function SpecialistSection() {
               </a>
 
               <a
-                href={CLINIC_INFO.instagramDoctor}
+                href={CLINIC_INFO.doctoralia}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/15 bg-white/5 hover:border-[#B48A4E] text-xs font-medium text-white transition-colors min-h-[44px]"
               >
-                <AtSign className="w-3.5 h-3.5 text-[#D1AE79]" strokeWidth={1.75} aria-hidden="true" />
-                <span>{CLINIC_INFO.instagramDoctorHandle}</span>
-                <ExternalLink className="w-3 h-3 text-white/55" strokeWidth={1.75} aria-hidden="true" />
+                <span>Perfil no Doctoralia</span>
+                <ExternalLink className="w-3.5 h-3.5 text-[#D1AE79]" strokeWidth={1.75} aria-hidden="true" />
               </a>
             </div>
 

@@ -29,19 +29,19 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title:
-    "Odontologia Fernando Rinaldi | Implantes, Reabilitação Oral e Ortodontia em Tubarão e Imbituba - SC",
+    "Odontologia Fernando Rinaldi | Lentes em Porcelana, Implantes e Ortodontia em Tubarão - SC",
   description:
-    "Reabilitação oral, implantes dentários, próteses em zircônia e ortodontia com Dr. Fernando da Silva Rinaldi (CRO-SC 7778) em Tubarão e Imbituba. Atendimento até 20h00 com estacionamento próprio e acessibilidade.",
+    "Lentes e facetas em porcelana, implantodontia, ortodontia e clínica geral com Dr. Fernando da Silva Rinaldi (CRO-SC 7778) em Tubarão - SC. Av. José Acácio Moreira, 1743 (CEP 88704-557). Atendimento até 20h00 com estacionamento próprio.",
   keywords: [
     "Odontologia Fernando Rinaldi",
     "Dr. Fernando da Silva Rinaldi",
     "CRO-SC 7778",
+    "Lentes em Porcelana Tubarão SC",
+    "Facetas em Porcelana Tubarão",
+    "Implantes Dentários Tubarão SC",
+    "Implantodontia Tubarão",
+    "Ortodontia Tubarão SC",
     "Dentista em Tubarão SC",
-    "Implantes Dentários Tubarão",
-    "Ortodontia Tubarão",
-    "Alinhadores Invisíveis Tubarão",
-    "Reabilitação Oral Zircônia",
-    "Dentista Imbituba SC",
     "Bairro Dehon Tubarão",
   ],
   authors: [{ name: "Dr. Fernando da Silva Rinaldi — CRO-SC 7778" }],
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: CLINIC_INFO.name,
     title:
-      "Odontologia Fernando Rinaldi | Implantes e Ortodontia em Tubarão e Imbituba",
+      "Odontologia Fernando Rinaldi | Lentes em Porcelana e Implantes em Tubarão - SC",
     description: CLINIC_INFO.proposition,
     images: [
       {
@@ -67,7 +67,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Odontologia Fernando Rinaldi | CRO-SC 7778",
+    title:
+      "Odontologia Fernando Rinaldi | Lentes em Porcelana, Implantes e Ortodontia em Tubarão - SC",
     description: CLINIC_INFO.proposition,
     images: ["/images/hero-desktop.jpg"],
   },
@@ -89,16 +90,23 @@ const jsonLd = {
   name: CLINIC_INFO.name,
   url: SITE_URL,
   image: `${SITE_URL}/images/hero-desktop.jpg`,
-  telephone: "+55-48-98406-5153",
+  logo: `${SITE_URL}/images/logo-clinica.png`,
+  telephone: "+55 48 98406-5153",
   priceRange: "$$",
-  medicalSpecialty: ["Dentistry", "Implantology", "Orthodontics"],
+  medicalSpecialty: [
+    "Dentistry",
+    "CosmeticDentistry",
+    "Implantology",
+    "Orthodontics",
+  ],
   description: CLINIC_INFO.proposition,
   founder: {
     "@type": "Person",
     name: CLINIC_INFO.doctor,
-    jobTitle: "Cirurgião-Dentista — Implantodontia e Ortodontia",
+    jobTitle:
+      "Cirurgião-Dentista — Lentes em Porcelana, Implantodontia e Ortodontia",
     identifier: CLINIC_INFO.cro,
-    sameAs: [CLINIC_INFO.doctoralia, CLINIC_INFO.instagramDoctor],
+    sameAs: [CLINIC_INFO.doctoralia, CLINIC_INFO.instagramClinic],
   },
   address: {
     "@type": "PostalAddress",
@@ -117,10 +125,6 @@ const jsonLd = {
     {
       "@type": "City",
       name: "Tubarão",
-    },
-    {
-      "@type": "City",
-      name: "Imbituba",
     },
   ],
   openingHoursSpecification: [
@@ -169,11 +173,7 @@ const jsonLd = {
     },
     reviewBody: CLINIC_INFO.realReview,
   },
-  sameAs: [
-    CLINIC_INFO.instagramClinic,
-    CLINIC_INFO.instagramDoctor,
-    CLINIC_INFO.doctoralia,
-  ],
+  sameAs: [CLINIC_INFO.instagramClinic, CLINIC_INFO.doctoralia],
 };
 
 export default function RootLayout({

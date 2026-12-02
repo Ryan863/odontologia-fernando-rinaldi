@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import ProceduresSection from "@/components/ProceduresSection";
+import PortfolioSection from "@/components/PortfolioSection";
 import SpecialistSection from "@/components/SpecialistSection";
 import ReviewsAndStructure from "@/components/ReviewsAndStructure";
 import UnitsAndContact from "@/components/UnitsAndContact";
@@ -14,6 +15,7 @@ export default function HomePage() {
       <main id="conteudo">
         <HeroSection />
         <ProceduresSection />
+        <PortfolioSection />
         <SpecialistSection />
         <ReviewsAndStructure />
         <UnitsAndContact />

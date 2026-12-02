@@ -21,8 +21,8 @@ if (typeof window !== "undefined") {
 const HERO_METRICS = [
   {
     icon: ShieldCheck,
-    label: "CRO-SC 7778",
-    detail: "Implantodontia e Ortodontia",
+    label: "CRO-SC 7778 • Tubarão – SC",
+    detail: "Lentes em Porcelana & Implantodontia",
   },
   {
     icon: Star,
@@ -37,7 +37,7 @@ const HERO_METRICS = [
   {
     icon: Car,
     label: "Estacionamento & Acessibilidade",
-    detail: "Estrutura adaptada no local",
+    detail: "Estrutura adaptada no Bairro Dehon",
   },
 ];
 
@@ -90,7 +90,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 z-0 pointer-events-none">
         <Image
           src="/images/hero-desktop.jpg"
-          alt="Consultório odontológico contemporâneo da Odontologia Fernando Rinaldi em Tubarão"
+          alt="Consultório odontológico contemporâneo da Odontologia Fernando Rinaldi em Tubarão - SC"
           fill
           priority
           fetchPriority="high"
@@ -99,7 +99,7 @@ export default function HeroSection() {
         />
         <Image
           src="/images/hero-mobile.jpg"
-          alt="Ambiente clínico da Odontologia Fernando Rinaldi"
+          alt="Ambiente clínico da Odontologia Fernando Rinaldi em Tubarão"
           fill
           priority
           fetchPriority="high"
@@ -113,23 +113,24 @@ export default function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-12 sm:pt-20 sm:pb-16 lg:pt-28 lg:pb-20">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-12 sm:pt-20 sm:pb-16 lg:pt-24 lg:pb-20">
         <div className="max-w-3xl">
           <p className="hero-stagger inline-flex items-center gap-2.5 text-[11px] sm:text-xs font-semibold tracking-[0.2em] uppercase text-[#D1AE79] mb-6">
             <span className="w-7 h-px bg-[#B48A4E]" aria-hidden="true" />
             <span>
-              Implantodontia • Ortodontia • Reabilitação Oral • {CLINIC_INFO.cro}
+              Lentes em Porcelana • Implantodontia • Tubarão - SC •{" "}
+              {CLINIC_INFO.cro}
             </span>
           </p>
 
           <h1 className="hero-stagger font-serif text-4xl sm:text-5xl lg:text-[64px] font-semibold tracking-tight leading-[1.02] text-white text-balance">
-            Precisão clínica e naturalidade em cada detalhe do seu sorriso.
+            Lentes em porcelana e implantes com precisão clínica e naturalidade.
           </h1>
 
           <p className="hero-stagger mt-6 text-base sm:text-lg text-white/85 leading-relaxed max-w-2xl">
             Atendimento odontológico individualizado com hora marcada em Tubarão
-            e Imbituba — especialistas em implantes dentários, próteses em
-            zircônia e alinhadores invisíveis.
+            – SC — referência em lentes e facetas em porcelana, implantodontia,
+            ortodontia e clínica geral.
           </p>
 
           <div className="hero-stagger mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -139,22 +140,22 @@ export default function HeroSection() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 px-6 py-4 rounded-xl bg-[#B48A4E] hover:bg-[#D1AE79] text-[#0D1B2A] text-xs font-semibold tracking-[0.15em] uppercase transition-colors min-h-[48px]"
             >
-              <span>Agendar Consulta pelo WhatsApp</span>
+              <span>Agendar Avaliação pelo WhatsApp</span>
               <ArrowRight className="w-4 h-4" strokeWidth={1.75} aria-hidden="true" />
             </a>
 
             <a
-              href="#procedimentos"
+              href="#portfolio"
               className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl border border-white/25 bg-white/5 hover:bg-white/10 text-white text-xs font-semibold tracking-[0.15em] uppercase transition-colors min-h-[48px]"
             >
-              <span>Conhecer os Tratamentos</span>
+              <span>Ver Resultados Reais</span>
               <ArrowRight className="w-4 h-4 text-[#D1AE79]" strokeWidth={1.75} aria-hidden="true" />
             </a>
           </div>
         </div>
 
         {/* Bottom Real Metrics Bar */}
-        <div className="mt-14 lg:mt-20 pt-8 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+        <div className="mt-14 lg:mt-18 pt-8 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
           {HERO_METRICS.map((metric) => {
             const Icon = metric.icon;
             return (

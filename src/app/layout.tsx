@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-import { CLINIC_INFO } from "@/data/clinic";
+import { CLINIC_INFO, GOOGLE_REVIEWS } from "@/data/clinic";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -158,21 +158,21 @@ const jsonLd = {
     "@type": "AggregateRating",
     ratingValue: "5.0",
     bestRating: "5",
-    ratingCount: "1",
+    ratingCount: String(GOOGLE_REVIEWS.length),
   },
-  review: {
+  review: GOOGLE_REVIEWS.map((item) => ({
     "@type": "Review",
     reviewRating: {
       "@type": "Rating",
-      ratingValue: "5",
+      ratingValue: String(item.rating),
       bestRating: "5",
     },
     author: {
       "@type": "Person",
-      name: "Paciente Verificado",
+      name: item.author,
     },
-    reviewBody: CLINIC_INFO.realReview,
-  },
+    reviewBody: item.text,
+  })),
   sameAs: [CLINIC_INFO.instagramClinic, CLINIC_INFO.doctoralia],
 };
 

@@ -29,6 +29,14 @@ export interface FacilityPillar {
   iconName: "car" | "accessibility" | "clock" | "creditCard";
 }
 
+export interface GoogleReview {
+  id: string;
+  author: string;
+  rating: number;
+  text: string;
+  badge: string;
+}
+
 export const CLINIC_INFO = {
   name: "Odontologia Fernando Rinaldi",
   shortName: "Fernando Rinaldi",
@@ -49,9 +57,11 @@ export const CLINIC_INFO = {
   instagramClinicHandle: "@odontologiafernandorinaldi",
   doctoralia: "https://www.doctoralia.com.br/perfil/fernando-da-silva-rinaldi",
   googleRating: "5.0",
+  googleReviewsUrl:
+    "https://www.google.com/maps/search/?api=1&query=Odontologia+Fernando+Rinaldi+Av.+Jos%C3%A9+Ac%C3%A1cio+Moreira+1743+Tubar%C3%A3o+SC",
   realReview:
-    "Ótimo trabalho em todos os detalhes: da higiene do local, experiência profissional e atendimento facilitado, além de estar localizado perto de tudo.",
-  realReviewAuthor: "Paciente verificado • Google Reviews",
+    "Ótimo trabalho em todos os detalhes: da higiene do local, experiência profissional e atendimento facilitado, além de estar localizado perto de tudo. Gostei bastante do resultado....nota 100.",
+  realReviewAuthor: "Marcelo Rinaldi • Google Reviews",
   address:
     "Av. José Acácio Moreira, 1743 – 1º andar, Bairro Dehon, Tubarão – SC, CEP 88704-557",
   addressShort:
@@ -221,6 +231,30 @@ export const PORTFOLIO_CASES: PortfolioCase[] = [
     image: "/images/caso-implante-protocolo.jpg",
     imageAlt:
       "Caso clínico real de prótese protocolo total fixa sobre implantes dentários",
+  },
+];
+
+export const GOOGLE_REVIEWS: GoogleReview[] = [
+  {
+    id: "review-paciente-verificada",
+    author: "Paciente Verificada",
+    rating: 5,
+    text: "Excelente atendimento, com profissionalismo, atenção e cuidado em cada etapa. Uma experiência que transmite confiança e segurança ao paciente. Fiquei muito satisfeita e recomendo o trabalho do Dr. Fernando Rinaldi.",
+    badge: "Avaliação verificada no Google",
+  },
+  {
+    id: "review-rodrigo-carvalho",
+    author: "Rodrigo Carvalho",
+    rating: 5,
+    text: "Excelente profissional! O Dr. Fernando é muito atencioso, competente e cuidadoso em todo o atendimento. Explica os procedimentos com clareza, transmite muita segurança e demonstra grande profissionalismo. Fiquei muito satisfeito com o resultado e com a qualidade do atendimento. Recomendo sem dúvidas!",
+    badge: "Avaliação verificada no Google",
+  },
+  {
+    id: "review-marcelo-rinaldi",
+    author: "Marcelo Rinaldi",
+    rating: 5,
+    text: "Ótimo trabalho em todos os detalhes: da higiene do local, experiência profissional e atendimento facilitado, além de estar localizado perto de tudo. Gostei bastante do resultado....nota 100.",
+    badge: "Avaliação verificada no Google",
   },
 ];
 

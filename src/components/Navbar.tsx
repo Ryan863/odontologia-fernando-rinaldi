@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowRight, Menu, Star, X } from "lucide-react";
 import { CLINIC_INFO, NAV_LINKS } from "@/data/clinic";
+import BrandLogo from "@/components/BrandLogo";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -64,19 +65,10 @@ export default function Navbar() {
           {/* Logo Editorial */}
           <a
             href="#conteudo"
-            className="flex items-center gap-3.5 group shrink-0 min-h-[44px]"
+            aria-label="Odontologia Fernando Rinaldi - Início"
+            className="shrink-0 min-h-[44px] flex items-center"
           >
-            <span className="w-10 h-10 rounded-xl border border-[#B48A4E]/60 bg-[#13263A] flex items-center justify-center font-serif text-base font-semibold tracking-wider text-[#D1AE79] transition-colors group-hover:border-[#D1AE79]">
-              FR
-            </span>
-            <span className="flex flex-col leading-none">
-              <span className="text-xs sm:text-sm font-semibold tracking-[0.16em] uppercase text-white">
-                Odontologia
-              </span>
-              <span className="text-[11px] sm:text-xs font-serif tracking-[0.14em] uppercase text-[#D1AE79] mt-1">
-                Fernando Rinaldi
-              </span>
-            </span>
+            <BrandLogo variant="navbar" />
           </a>
 
           {/* Links Desktop */}
@@ -129,19 +121,7 @@ export default function Navbar() {
           className="fixed inset-0 z-50 bg-[#0D1B2A] text-white flex flex-col justify-between p-6 overflow-y-auto"
         >
           <div className="flex items-center justify-between border-b border-white/10 pb-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 rounded-xl border border-[#B48A4E]/60 bg-[#13263A] flex items-center justify-center font-serif text-base font-semibold text-[#D1AE79]">
-                FR
-              </span>
-              <div className="leading-none">
-                <p className="text-xs font-semibold tracking-[0.16em] uppercase text-white">
-                  Odontologia
-                </p>
-                <p className="text-xs font-serif tracking-[0.14em] uppercase text-[#D1AE79] mt-1">
-                  Fernando Rinaldi
-                </p>
-              </div>
-            </div>
+            <BrandLogo variant="drawer" />
             <button
               type="button"
               onClick={() => setMenuOpen(false)}

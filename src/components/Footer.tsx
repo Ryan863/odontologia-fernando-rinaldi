@@ -1,5 +1,6 @@
 import { AtSign, ExternalLink, MapPin, Phone } from "lucide-react";
 import { CLINIC_INFO, NAV_LINKS } from "@/data/clinic";
+import BrandLogo from "@/components/BrandLogo";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -9,20 +10,8 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
           {/* Identificação Institucional */}
-          <div className="md:col-span-5 space-y-4">
-            <div className="flex items-center gap-3.5">
-              <span className="w-10 h-10 rounded-xl border border-[#B48A4E]/60 bg-[#13263A] flex items-center justify-center font-serif text-base font-semibold text-[#D1AE79]">
-                FR
-              </span>
-              <div className="leading-none">
-                <p className="text-xs font-semibold tracking-[0.16em] uppercase text-white">
-                  Odontologia
-                </p>
-                <p className="text-xs font-serif tracking-[0.14em] uppercase text-[#D1AE79] mt-1">
-                  Fernando Rinaldi
-                </p>
-              </div>
-            </div>
+          <div className="md:col-span-5 space-y-5">
+            <BrandLogo variant="footer" showSubtitle />
 
             <p className="text-sm text-white/75 leading-relaxed max-w-md">
               {CLINIC_INFO.proposition}

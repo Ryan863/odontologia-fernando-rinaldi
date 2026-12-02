@@ -14,15 +14,23 @@ export default function Footer() {
             <a
               href="#conteudo"
               aria-label="Odontologia Fernando Rinaldi - Topo"
-              className="inline-block"
+              className="inline-flex items-center gap-3.5 group"
             >
               <Image
                 src="/images/logo-clinica.png"
-                alt="Odontologia Fernando Rinaldi"
-                width={1383}
-                height={777}
-                className="h-14 sm:h-16 w-auto object-contain brightness-0 invert opacity-95"
+                alt="Símbolo oficial Odontologia Fernando Rinaldi"
+                width={1001}
+                height={654}
+                className="h-11 sm:h-12 w-auto object-contain"
               />
+              <span className="flex flex-col leading-none">
+                <span className="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-white">
+                  Odontologia Fernando Rinaldi
+                </span>
+                <span className="text-[10px] sm:text-[11px] font-semibold tracking-[0.22em] uppercase text-[#C8A46B] mt-1">
+                  Tubarão • SC
+                </span>
+              </span>
             </a>
 
             <p className="text-sm text-white/75 leading-relaxed max-w-md">

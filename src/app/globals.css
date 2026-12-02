@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+
+  --color-navy-950: #08121D;
+  --color-navy-900: #0D1B2A;
+  --color-navy-800: #13263A;
+  --color-navy-700: #1C3550;
+
+  --color-ivory: #F8F7F4;
+  --color-ivory-deep: #EFECE5;
+
+  --color-ink: #0F1E2E;
+  --color-ink-muted: #4A5A6A;
+
+  --color-gold: #B48A4E;
+  --color-gold-light: #D1AE79;
+  --color-gold-bronze: #9A723A;
+  --color-gold-ink: #7D5A28;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #0D1B2A;
+    color: #0F1E2E;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #B48A4E;
+    outline-offset: 2px;
+  }
+}
+
+.bg-clinical-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.032'/%3E%3C/svg%3E");
+}

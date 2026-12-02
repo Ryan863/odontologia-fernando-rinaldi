@@ -29,82 +29,84 @@ export default function Navbar() {
   }, [menuOpen]);
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-[#0B131E]/85 backdrop-blur-md border-b border-white/10">
-      <nav
-        aria-label="Navegação principal"
-        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4"
-      >
-        {/* Marca Legível à Esquerda */}
-        <a
-          href="#conteudo"
-          aria-label="Odontologia Fernando Rinaldi - Início"
-          className="shrink-0 min-h-[44px] flex items-center gap-3.5 group"
+    <>
+      <header className="sticky top-0 z-50 w-full bg-[#0B131E]/85 backdrop-blur-md border-b border-white/10">
+        <nav
+          aria-label="Navegação principal"
+          className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3"
         >
-          <Image
-            src="/images/logo-clinica.png"
-            alt="Símbolo oficial Odontologia Fernando Rinaldi"
-            width={1001}
-            height={654}
-            priority
-            className="h-9 sm:h-11 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
-          />
-          <span className="flex flex-col leading-none">
-            <span className="font-serif text-base sm:text-xl font-semibold tracking-tight text-white">
-              Odontologia Fernando Rinaldi
-            </span>
-            <span className="text-[10px] sm:text-[11px] font-semibold tracking-[0.22em] uppercase text-[#C8A46B] mt-1">
-              Tubarão • SC
-            </span>
-          </span>
-        </a>
-
-        {/* Links Centrais */}
-        <ul className="hidden lg:flex items-center gap-7">
-          {NAV_LINKS.map((item) => (
-            <li key={item.href}>
-              <a
-                href={item.href}
-                className="text-xs font-medium tracking-[0.12em] uppercase text-slate-200 hover:text-amber-300 transition-colors py-2 inline-block"
-              >
-                {item.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-
-        {/* Botão CTA + Trigger Mobile */}
-        <div className="flex items-center gap-3">
+          {/* Marca Legível à Esquerda */}
           <a
-            href={CLINIC_INFO.whatsappDefaultUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#C8A46B] hover:bg-[#D6B682] text-[#0B131E] text-xs font-semibold tracking-[0.15em] uppercase transition-colors min-h-[44px]"
+            href="#conteudo"
+            aria-label="Odontologia Fernando Rinaldi - Início"
+            className="min-w-0 flex-1 lg:flex-initial min-h-[44px] flex items-center gap-3 group"
           >
-            <span>Agendar Avaliação</span>
-            <ArrowRight className="w-4 h-4" strokeWidth={1.75} aria-hidden="true" />
+            <Image
+              src="/images/logo-clinica.png"
+              alt="Símbolo oficial Odontologia Fernando Rinaldi"
+              width={1001}
+              height={654}
+              priority
+              className="h-9 sm:h-11 w-auto shrink-0 object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+            />
+            <span className="flex flex-col leading-none min-w-0">
+              <span className="font-serif text-[15px] sm:text-xl font-semibold tracking-tight text-white truncate">
+                Odontologia Fernando Rinaldi
+              </span>
+              <span className="text-[10px] sm:text-[11px] font-semibold tracking-[0.22em] uppercase text-[#C8A46B] mt-1">
+                Tubarão • SC
+              </span>
+            </span>
           </a>
 
-          <button
-            type="button"
-            onClick={() => setMenuOpen(true)}
-            aria-label="Abrir menu de navegação"
-            aria-expanded={menuOpen}
-            aria-controls="mobile-nav-drawer"
-            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-white/15 bg-white/5 text-white hover:border-[#C8A46B] transition-colors"
-          >
-            <Menu className="w-5 h-5" strokeWidth={1.75} aria-hidden="true" />
-          </button>
-        </div>
-      </nav>
+          {/* Links Centrais */}
+          <ul className="hidden lg:flex items-center gap-7">
+            {NAV_LINKS.map((item) => (
+              <li key={item.href}>
+                <a
+                  href={item.href}
+                  className="text-xs font-medium tracking-[0.12em] uppercase text-slate-200 hover:text-amber-300 transition-colors py-2 inline-block"
+                >
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
 
-      {/* Drawer Fullscreen Mobile */}
+          {/* Botão CTA + Trigger Mobile */}
+          <div className="flex items-center gap-3 shrink-0">
+            <a
+              href={CLINIC_INFO.whatsappDefaultUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden sm:inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#C8A46B] hover:bg-[#D6B682] text-[#0B131E] text-xs font-semibold tracking-[0.15em] uppercase transition-colors min-h-[44px]"
+            >
+              <span>Agendar Avaliação</span>
+              <ArrowRight className="w-4 h-4" strokeWidth={1.75} aria-hidden="true" />
+            </a>
+
+            <button
+              type="button"
+              onClick={() => setMenuOpen(true)}
+              aria-label="Abrir menu de navegação"
+              aria-expanded={menuOpen}
+              aria-controls="mobile-nav-drawer"
+              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-white/15 bg-white/5 text-white hover:border-[#C8A46B] transition-colors cursor-pointer"
+            >
+              <Menu className="w-5 h-5" strokeWidth={1.75} aria-hidden="true" />
+            </button>
+          </div>
+        </nav>
+      </header>
+
+      {/* Drawer Fullscreen Mobile (fora do backdrop-blur para não prender position:fixed) */}
       {menuOpen && (
         <div
           id="mobile-nav-drawer"
           role="dialog"
           aria-modal="true"
           aria-label="Menu de navegação"
-          className="fixed inset-0 z-50 bg-[#0B131E] text-white flex flex-col justify-between p-6 overflow-y-auto"
+          className="fixed inset-0 z-[100] h-[100dvh] w-full bg-[#0B131E] text-white flex flex-col justify-between p-6 overflow-y-auto"
         >
           <div className="flex items-center justify-between border-b border-white/10 pb-5">
             <div className="flex items-center gap-3">
@@ -182,6 +184,6 @@ export default function Navbar() {
           </div>
         </div>
       )}
-    </header>
+    </>
   );
 }

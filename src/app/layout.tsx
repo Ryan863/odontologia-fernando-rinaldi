@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   title:
     "Odontologia Fernando Rinaldi | Lentes em Porcelana, Implantes e Ortodontia em Tubarão - SC",
   description:
-    "Lentes e facetas em porcelana, implantodontia, ortodontia e clínica geral com Dr. Fernando da Silva Rinaldi (CRO-SC 7778) em Tubarão - SC. Av. José Acácio Moreira, 1743 (CEP 88704-557). Atendimento até 20h00 com estacionamento próprio.",
+    "Lentes e facetas em porcelana, implantodontia, ortodontia e clínica geral com Dr. Fernando da Silva Rinaldi (CRO-SC 7778) em Tubarão - SC. Av. José Acácio Moreira, 1743 – 1º andar (CEP 88704-557). Atendimento até 20h00 no Bairro Dehon.",
   keywords: [
     "Odontologia Fernando Rinaldi",
     "Dr. Fernando da Silva Rinaldi",
@@ -142,18 +142,6 @@ const jsonLd = {
     },
   ],
   paymentAccepted: "Cartão de Crédito, Cartão de Débito, NFC, PIX",
-  amenityFeature: [
-    {
-      "@type": "LocationFeatureSpecification",
-      name: "Estacionamento próprio no local",
-      value: true,
-    },
-    {
-      "@type": "LocationFeatureSpecification",
-      name: "Estacionamento e banheiro acessíveis para cadeirantes",
-      value: true,
-    },
-  ],
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "5.0",

@@ -5,11 +5,11 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import {
-  Accessibility,
   ArrowUpRight,
   Car,
   Clock,
   CreditCard,
+  MapPin,
   Quote,
   Star,
 } from "lucide-react";
@@ -24,8 +24,8 @@ if (typeof window !== "undefined") {
 }
 
 const ICON_MAP = {
+  mapPin: MapPin,
   car: Car,
-  accessibility: Accessibility,
   clock: Clock,
   creditCard: CreditCard,
 } as const;
@@ -217,7 +217,7 @@ export default function ReviewsAndStructure() {
           </a>
         </div>
 
-        {/* 4 Selos de Comodidade e Acessibilidade */}
+        {/* 4 Selos de Comodidade e Localização */}
         <div className="facility-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {FACILITY_PILLARS.map((pillar) => {
             const Icon = ICON_MAP[pillar.iconName];

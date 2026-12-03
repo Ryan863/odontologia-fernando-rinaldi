@@ -26,7 +26,7 @@ export interface FacilityPillar {
   id: string;
   title: string;
   description: string;
-  iconName: "car" | "accessibility" | "clock" | "creditCard";
+  iconName: "mapPin" | "car" | "clock" | "creditCard";
 }
 
 export interface GoogleReview {
@@ -67,7 +67,7 @@ export const CLINIC_INFO = {
   addressShort:
     "Av. José Acácio Moreira, 1743 – 1º andar, Dehon, Tubarão – SC, CEP 88704-557",
   addressReference:
-    "Em cima da Casa das Linhas • Estacionamento próprio no local",
+    "Em cima da Casa das Linhas • Estacionamento pago disponível bem ao lado do consultório para sua comodidade.",
   hoursTitle: "Segunda a sexta-feira",
   hoursSummary: "09h00 às 12h00 e 14h00 às 20h00 (com hora marcada)",
   directionsUrl:
@@ -260,18 +260,18 @@ export const GOOGLE_REVIEWS: GoogleReview[] = [
 
 export const FACILITY_PILLARS: FacilityPillar[] = [
   {
-    id: "estacionamento",
-    title: "Estacionamento Próprio no Local",
+    id: "localizacao-privilegiada",
+    title: "Localização Privilegiada",
     description:
-      "Chegue com tranquilidade e segurança utilizando o estacionamento privativo da clínica no Bairro Dehon.",
-    iconName: "car",
+      "Av. José Acácio Moreira, 1743 – 1º andar (em cima da Casa das Linhas), próximo a tudo no Bairro Dehon.",
+    iconName: "mapPin",
   },
   {
-    id: "acessibilidade",
-    title: "Acessibilidade Completa",
+    id: "estacionamento-ao-lado",
+    title: "Estacionamento ao Lado",
     description:
-      "Estacionamento e banheiro adaptados para cadeirantes, garantindo conforto e autonomia.",
-    iconName: "accessibility",
+      "Estacionamento pago disponível bem ao lado do consultório para sua comodidade.",
+    iconName: "car",
   },
   {
     id: "horario-estendido",

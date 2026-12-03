@@ -7,8 +7,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import {
   ArrowRight,
-  Car,
   Clock,
+  MapPin,
   ShieldCheck,
   Star,
 } from "lucide-react";
@@ -35,9 +35,9 @@ const HERO_METRICS = [
     detail: "Segunda a sexta com hora marcada",
   },
   {
-    icon: Car,
-    label: "Estacionamento & Acessibilidade",
-    detail: "Estrutura adaptada no Bairro Dehon",
+    icon: MapPin,
+    label: "Localização Privilegiada",
+    detail: "Av. José Acácio Moreira, 1743 • Em cima da Casa das Linhas",
   },
 ];
 
